@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillSwap - Skill Profile</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="skills.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container-fluid px-4 px-md-5">
+            <a class="navbar-brand" href="#">
+                <span class="brand-icon">
+                    <i class="bi bi-arrow-left-right"></i>
+                </span>
+                <span>Skill<span class="brand-green">Swap</span></span>
+            </a>
+
+            <span class="step-text">Step 1 of 1</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-container">
+
+        <!-- Heading -->
+        <section class="page-heading">
+            <div>
+                <p class="eyebrow">BUILD YOUR SKILL PROFILE</p>
+
+                <h1>What can we discuss together?</h1>
+
+                <p class="subtitle">
+                    Choose at least one skill on each side.
+                    You can update these anytime.
+                </p>
+            </div>
+
+            <div class="heading-icon">
+                <i class="bi bi-arrow-left-right"></i>
+            </div>
+        </section>
+
+        <!-- Skill Cards -->
+        <section class="row g-4 skill-row">
+
+            <!-- Skills I Know -->
+            <div class="col-lg-6">
+                <div class="skill-card">
+
+                    <div class="card-heading">
+                        <div class="card-icon">
+                            <i class="bi bi-chat-square-text"></i>
+                        </div>
+
+                        <div>
+                            <h2>Skills I Know</h2>
+                            <p>Technologies and skills you are familiar with</p>
+                        </div>
+                    </div>
+
+                    <div class="skills-list" id="knownSkills">
+
+                        <button class="skill-chip" data-skill="Python">Python</button>
+                        <button class="skill-chip" data-skill="Java">Java</button>
+                        <button class="skill-chip" data-skill="C++">C++</button>
+                        <button class="skill-chip" data-skill="UI/UX Design">UI/UX Design</button>
+                        <button class="skill-chip" data-skill="HTML & CSS">HTML & CSS</button>
+                        <button class="skill-chip" data-skill="JavaScript">JavaScript</button>
+                        <button class="skill-chip" data-skill="SQL">SQL</button>
+
+                    </div>
+
+                    <button class="add-skill-btn" data-target="knownSkills">
+                        + Add another skill
+                    </button>
+
+                </div>
+            </div>
+
+            <!-- Skills I Want to Discuss -->
+            <div class="col-lg-6">
+                <div class="skill-card">
+
+                    <div class="card-heading">
+                        <div class="card-icon">
+                            <i class="bi bi-compass"></i>
+                        </div>
+
+                        <div>
+                            <h2>Skills I Want to Discuss</h2>
+                            <p>Topics you are interested in discussing</p>
+                        </div>
+                    </div>
+
+                    <div class="skills-list" id="wantedSkills">
+
+                        <button class="skill-chip" data-skill="Web Development">Web Development</button>
+                        <button class="skill-chip" data-skill="Mobile Development">Mobile Development</button>
+                        <button class="skill-chip" data-skill="AI & Machine Learning">AI & Machine Learning</button>
+                        <button class="skill-chip" data-skill="Database">Database</button>
+                        <button class="skill-chip" data-skill="Cybersecurity">Cybersecurity</button>
+                        <button class="skill-chip" data-skill="UI/UX Design">UI/UX Design</button>
+                        <button class="skill-chip" data-skill="Software Engineering">Software Engineering</button>
+
+                    </div>
+
+                    <button class="add-skill-btn" data-target="wantedSkills">
+                        + Add another skill
+                    </button>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Bottom Selection Area -->
+        <section class="bottom-section">
+
+            <div class="selection-info">
+                <strong id="selectedCount">0 skills selected.</strong>
+                <span>Great matches start with clear goals.</span>
+            </div>
+
+            <button class="find-btn" id="findMatchesBtn">
+                Find my matches
+                <i class="bi bi-arrow-right"></i>
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/skills.js"></script>
+
+</body>
+</html>
