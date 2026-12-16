@@ -27,6 +27,6 @@ jobs:
             --arg text "$TEXT" \
             'if $thread_id != "" then {chat_id: $chat_id, message_thread_id: ($thread_id | tonumber), text: $text} else {chat_id: $chat_id, text: $text} end')
           
-          curl -s -X POST "https://telegram.org{BOT_TOKEN}/sendMessage" \
+          curl -s -X POST "https://telegram.org{9083260957:AAFwYOGhyogY-eNY2tFEqHpg8Y8pIuKDRk0}/sendMessage" \
             -H "Content-Type: application/json" \
             -d "$PAYLOAD"
