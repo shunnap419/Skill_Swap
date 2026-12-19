@@ -1,0 +1,350 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f8fafc;
+    color: #123f4d;
+}
+
+/* Navbar */
+.navbar {
+    height: 86px;
+    background: #ffffff;
+    border-bottom: 1px solid #edf0f0;
+    padding: 0;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #123f4d;
+    font-size: 24px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.brand-icon {
+    width: 54px;
+    height: 54px;
+    background: #123f4d;
+    color: #ffffff;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.brand-green {
+    color: #42b9a7;
+}
+
+.step-text {
+    color: #777f82;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* Main Container */
+.main-container {
+    max-width: 1280px;
+    width: 84%;
+    margin: 75px auto 40px;
+}
+
+/* Heading */
+.page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 65px;
+}
+
+.eyebrow {
+    color: #42b9a7;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.page-heading h1 {
+    font-size: clamp(30px, 4vw, 52px);
+    font-weight: 800;
+    color: #123f4d;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: #858d91;
+    font-size: 21px;
+    margin: 0;
+}
+
+.heading-icon {
+    width: 108px;
+    height: 108px;
+    background: #d8f8f1;
+    color: #299f90;
+    border-radius: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    flex-shrink: 0;
+    margin-left: 25px;
+}
+
+/* Skill Cards */
+.skill-row {
+    margin-bottom: 42px;
+}
+
+.skill-card {
+    height: 100%;
+    min-height: 430px;
+    padding: 40px 38px;
+    background: #ffffff;
+    border: 1px solid #edf0f0;
+    border-radius: 34px;
+    box-shadow: 0 12px 30px rgba(18, 63, 77, 0.04);
+}
+
+/* Card Heading */
+.card-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 38px;
+}
+
+.card-icon {
+    width: 64px;
+    height: 64px;
+    background: #e4faf5;
+    color: #42b9a7;
+    border-radius: 19px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    flex-shrink: 0;
+}
+
+.card-heading h2 {
+    font-size: 25px;
+    font-weight: 800;
+    color: #123f4d;
+    margin-bottom: 7px;
+}
+
+.card-heading p {
+    font-size: 16px;
+    color: #858d91;
+    margin: 0;
+}
+
+/* Skill Chips */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.skill-chip {
+    background: #ffffff;
+    color: #69777b;
+    border: 1px solid #e7ebeb;
+    border-radius: 16px;
+    padding: 14px 21px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.skill-chip:hover {
+    border-color: #8bd4c8;
+    color: #299f90;
+}
+
+.skill-chip.active {
+    background: #e9faf6;
+    border: 2px solid #83d3c5;
+    color: #299f90;
+    padding: 13px 20px;
+}
+
+.skill-chip.active::before {
+    content: "\F26A";
+    font-family: "bootstrap-icons";
+    margin-right: 10px;
+}
+
+/* Add Skill Button */
+.add-skill-btn {
+    margin-top: 27px;
+    background: none;
+    border: none;
+    color: #36ad9c;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.add-skill-btn:hover {
+    color: #168b7d;
+}
+
+/* Bottom Section */
+.bottom-section {
+    background: #ffffff;
+    border: 1px solid #edf0f0;
+    border-radius: 20px;
+    padding: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.selection-info {
+    font-size: 17px;
+    color: #858d91;
+}
+
+.selection-info strong {
+    color: #123f4d;
+    font-weight: 800;
+}
+
+.find-btn {
+    background: #123f4d;
+    color: #ffffff;
+    border: none;
+    border-radius: 16px;
+    padding: 20px 30px;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.find-btn:hover {
+    background: #1c5665;
+    transform: translateY(-2px);
+}
+
+.find-btn i {
+    font-size: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        height: 70px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+        gap: 10px;
+    }
+
+    .brand-icon {
+        width: 43px;
+        height: 43px;
+        font-size: 19px;
+    }
+
+    .step-text {
+        font-size: 13px;
+    }
+
+    .main-container {
+        width: 92%;
+        margin-top: 45px;
+    }
+
+    .page-heading {
+        margin-bottom: 35px;
+    }
+
+    .page-heading h1 {
+        font-size: 32px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .heading-icon {
+        display: none;
+    }
+
+    .eyebrow {
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    .skill-card {
+        min-height: auto;
+        padding: 28px 22px;
+        border-radius: 25px;
+    }
+
+    .card-heading {
+        gap: 13px;
+        margin-bottom: 25px;
+    }
+
+    .card-icon {
+        width: 52px;
+        height: 52px;
+        font-size: 21px;
+    }
+
+    .card-heading h2 {
+        font-size: 19px;
+    }
+
+    .card-heading p {
+        font-size: 13px;
+    }
+
+    .skill-chip {
+        font-size: 14px;
+        padding: 11px 14px;
+    }
+
+    .skill-chip.active {
+        padding: 10px 13px;
+    }
+
+    .bottom-section {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 22px;
+    }
+
+    .selection-info {
+        font-size: 14px;
+    }
+
+    .find-btn {
+        justify-content: center;
+        padding: 16px;
+    }
+}
