@@ -1,4 +1,4 @@
-name: Telegram Git Push Notification
+name: Telegram Notification
 
 on:
   push:

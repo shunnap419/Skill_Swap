@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillSwap — Learn together. Grow together.</title>
+
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link
+    href="https://googleapis.com"
+    rel="stylesheet"
+  />
+  <link
+    href="https://jsdelivr.net"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <div id="landing-view">
+    <header class="top-nav">
+      <div class="page-container nav-inner">
+        <a href="#" class="brand-link" onclick="showLanding(); return false;">
+          <span class="brand-icon">⇄</span>
+          <span class="brand-text">SkillSwap</span>
+        </a>
+
+        <nav class="nav-links">
+          <a href="#how-it-works" class="nav-center-link">How it works</a>
+          <a href="#community" class="nav-center-link">Community</a>
+          <a href="#safety" class="nav-center-link">Safety</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button
+            type="button"
+            class="btn-login-link"
+            onclick="openAuth('login')"
+          >
+            Log in
+          </button>
+          <button
+            type="button"
+            class="btn btn-navy"
+            onclick="openAuth('register')"
+          >
+            Join SkillSwap
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-container hero-wrapper">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="hero-pill">
+            <span class="hero-dot"></span>
+            <span>Learn together. Grow together.</span>
+          </div>
+
+          <h1 class="hero-title">
+            Your next skill is one<br />
+            conversation away.
+          </h1>
+
+          <p class="hero-desc">
+            Share what you know. Learn what you love. SkillSwap connects curious
+            people for practical, human-to-human learning.
+          </p>
+
+          <div class="hero-buttons">
+            <button
+              type="button"
+              class="btn btn-teal"
+              onclick="openAuth('register')"
+            >
+              Start swapping skills &rarr;
+            </button>
+            <a href="#how-it-works" class="btn btn-soft">
+              <span class="play-badge">&#9654;</span>
+              <span>See how it works</span>
+            </a>
+          </div>
+
+          <div class="social-proof" id="community">
+            <div class="avatar-stack">
+              <span class="avatar-chip" style="background-color: #d6efe8;">AM</span>
+              <span class="avatar-chip" style="background-color: #fce7cf;">JK</span>
+              <span class="avatar-chip" style="background-color: #f9d8dc;">NP</span>
+              <span class="avatar-chip" style="background-color: #d9e6fa;">SR</span>
+            </div>
+            <span class="proof-text">
+              <strong>12,000+</strong> learners already swapping
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="match-stage">
+            <div class="score-badge">
+              <div class="score-badge-label">MATCH SCORE</div>
+              <div class="score-badge-value">96%</div>
+            </div>
+
+            <div class="match-card">
+              <div>
+                <div class="match-eyebrow">A PERFECT MATCH</div>
+                <div class="match-headline">
+                  Teach design.<br />
+                  Learn Spanish.
+                </div>
+              </div>
+
+              <div class="pair-bar">
+                <div class="pair-person">
+                  <span class="pair-initials">AR</span>
+                  <div>
+                    <div class="pair-name">Alex Rivera</div>
+                    <div class="pair-role">Product designer</div>
+                  </div>
+                </div>
+
+                <span class="pair-swap-btn">⇄</span>
+
+                <div class="pair-person pair-person-right">
+                  <div>
+                    <div class="pair-name">Sofia Ramos</div>
+                    <div class="pair-role">Language coach</div>
+                  </div>
+                  <span class="pair-initials">SR</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="session-float">
+              <span class="session-icon">&#128197;</span>
+              <div>
+                <div class="session-title">First session booked</div>
+                <div class="session-time">Saturday &middot; 10:00 AM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="steps-row" id="how-it-works">
+        <div class="steps-grid">
+          <div>
+            <div>
+              <span class="step-num">01</span>
+              <span class="step-title">Tell us your skills</span>
+            </div>
+            <p class="step-desc">
+              Choose what you can share and what you want to learn.
+            </p>
+          </div>
+
+          <div>
+            <div>
+              <span class="step-num">02</span>
+              <span class="step-title">Meet your match</span>
+            </div>
+            <p class="step-desc">
+              Discover people whose goals complement your own.
+            </p>
+          </div>
+
+          <div id="safety">
+            <div>
+              <span class="step-num">03</span>
+              <span class="step-title">Learn together</span>
+            </div>
+            <p class="step-desc">
+              Chat, plan a session, and grow through conversation.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="auth-view" class="auth-shell d-none-view">
+    <div class="auth-grid">
+      <div class="auth-left">
+        <div>
+          <a
+            href="#"
+            class="brand-link light"
+            onclick="showLanding(); return false;"
+          >
+            <span class="brand-icon">⇄</span>
+            <span class="brand-text">SkillSwap</span>
+          </a>
+        </div>
+
+        <div class="auth-left-body">
+          <div class="auth-eyebrow">Community-Powered Learning</div>
+          <h2 class="auth-headline">
+            One skill shared.<br />
+            Two people growing.
+          </h2>
+          <p class="auth-copy">
+            Join a thoughtful community where knowledge is the currency and
+            curiosity opens every door.
+          </p>
+
+          <div class="auth-stats">
+            <div>
+              <div class="stat-value">12k+</div>
+              <div class="stat-label">Members</div>
+            </div>
+            <div>
+              <div class="stat-value">84</div>
+              <div class="stat-label">Countries</div>
+            </div>
+            <div>
+              <div class="stat-value">4.9</div>
+              <div class="stat-label">Avg. rating</div>
+            </div>
+          </div>
+        </div>
+
+        <div></div>
+      </div>
+
+      <div class="auth-right">
+        <div class="auth-box">
+          <button
+            type="button"
+            class="back-home-btn"
+            onclick="showLanding()"
+          >
+            &larr; Back to home
+          </button>
+
+          <h2 id="auth-heading" class="auth-title">Welcome back</h2>
+          <p id="auth-subtitle" class="auth-subtitle">
+            Your learning community is waiting.
+          </p>
+
+          <div class="segmented-switch">
+            <button
+              type="button"
+              id="tab-register"
+              class="segmented-btn"
+              onclick="switchAuthMode('register')"
+            >
+              Register
+            </button>
+            <button
+              type="button"
+              id="tab-login"
+              class="segmented-btn active"
+              onclick="switchAuthMode('login')"
+            >
+              Log in
+            </button>
+          </div>
+
+          <form id="auth-form" onsubmit="handleAuthSubmit(event)">
+            <div id="full-name-group" class="field-group d-none-view">
+              <label for="full-name" class="form-label auth-label">
+                Full name
+              </label>
+              <input
+                type="text"
+                id="full-name"
+                class="form-control auth-input"
+                placeholder="Alex Rivera"
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="email" class="form-label auth-label">
+                Email address
+              </label>
+              <input
+                type="email"
+                id="email"
+                class="form-control auth-input"
+                placeholder="alex@example.com"
+                required
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="password" class="form-label auth-label">
+                Password
+              </label>
+              <input
+                type="password"
+                id="password"
+                class="form-control auth-input"
+                placeholder="At least 8 characters"
+                minlength="8"
+                required
+              />
+            </div>
+
+            <button
+              type="submit"
+              id="auth-submit-btn"
+              class="btn btn-teal auth-submit"
+            >
+              Log in &rarr;
+            </button>
+
+            <div
+              id="auth-feedback"
+              class="auth-feedback d-none-view"
+              role="alert"
+            ></div>
+          </form>
+
+          <p class="auth-terms">
+            By continuing, you agree to our Terms of Service and Community
+            Guidelines.
+          </p>
+        </div>
