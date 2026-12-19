@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillSwap — Discover people</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="DiscoverPage.css" />
+</head>
+<body>
+
+  <div class="app-layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-icon">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/>
+            <path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/>
+          </svg>
+        </div>
+        <div>Skill<span>Swap</span></div>
+      </a>
+
+      <nav class="side-nav">
+        <a href="DiscoverPage.html" class="nav-item active">
+          <span>&#8962;</span> Discover
+        </a>
+        <a href="#matches-section" class="nav-item">
+          <span>&#128101;</span> My swaps
+        </a>
+        <a href="#upcoming-section" class="nav-item">
+          <span>&#128172;</span> Messages
+          <span class="nav-badge">2</span>
+        </a>
+        <a href="#upcoming-section" class="nav-item">
+          <span>&#128197;</span> Sessions
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="goal-card">
+          <div class="goal-header">
+            <span>Weekly goal</span>
+            <strong>1 of 2 sessions</strong>
+          </div>
+          <div class="goal-bar">
+            <div class="goal-fill"></div>
+          </div>
+        </div>
+
+        <div class="profile-box">
+          <div class="profile-avatar">m</div>
+          <div class="profile-info">
+            <strong id="profileName">milo</strong>
+            <span>View profile</span>
+          </div>
+          <span class="profile-dots">&middot;&middot;&middot;</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="page-heading">
+          <h1>Discover people</h1>
+          <p>Thoughtful matches for your learning goals</p>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="search-box">
+            <span class="search-icon">&#128269;</span>
+            <input type="text" id="searchInput" placeholder="Search skills or people" />
+          </div>
+          <button type="button" class="bell-btn" onclick="alert('No new notifications right now.')" title="Notifications">
+            &#128276;
+          </button>
+        </div>
+      </header>
+
+      <!-- Exchange Banner -->
+      <section class="exchange-banner">
+        <div class="exchange-left">
+          <span class="exchange-label">YOUR EXCHANGE</span>
+          <div class="exchange-pills">
+            <span class="pill-share" id="shareDisplay">UI/UX Design</span>
+            <span class="pill-arrow">&#8644;</span>
+            <span class="pill-discuss" id="discussDisplay">React</span>
+          </div>
+        </div>
+
+        <div class="exchange-right">
+          <div class="compat-count">
+            <strong id="compatibleCount">18</strong>
+            <span>compatible members</span>
+          </div>
+          <a href="chooseSkill.html" class="edit-skills-btn">Edit skills</a>
+        </div>
+      </section>
+
+      <!-- Matches Section -->
+      <section class="matches-section" id="matches-section">
+        <div class="section-header">
+          <div>
+            <h2>Top matches for you</h2>
+            <p>Based on your skills, goals, and availability</p>
+          </div>
+
+          <button type="button" class="filters-btn" id="filterToggleBtn">
+            &#9776; Filters
+          </button>
+        </div>
+
+        <div class="matches-grid" id="matchesGrid"></div>
+      </section>
+
+      <!-- Bottom Row: Upcoming Session + Skill Streak -->
+      <section class="bottom-grid" id="upcoming-section">
+        <div class="upcoming-card">
+          <div class="card-header-row">
+            <h2>Upcoming session</h2>
+            <a href="#" class="view-all-link" onclick="event.preventDefault(); alert('Showing all scheduled sessions.')">View all</a>
+          </div>
+
+          <div class="session-item">
+            <div class="date-box">
+              <span>JUN</span>
+              <strong>18</strong>
+            </div>
+
+            <div class="session-avatar">SR</div>
+
+            <div class="session-meta">
+              <h3>Spanish conversation with Sofia</h3>
+              <p>10:00 AM &middot; 45 minutes &middot; Video call</p>
+            </div>
+
+            <button type="button" class="join-room-btn" onclick="alert('Joining video room with Sofia...')">
+              Join room
+            </button>
+          </div>
+        </div>
+
+        <div class="streak-card">
+          <span class="streak-label">SKILL STREAK</span>
+          <div class="streak-value">4 weeks</div>
+          <p>You&rsquo;re building a wonderful learning habit. Keep going.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Help Button -->
+  <button type="button" class="help-btn" onclick="alert('Click Invite to swap to send a session request, or Edit skills to return to chooseSkill.html.')" title="Help">
+    ?
+  </button>
+
+  <script src="DiscoverPage.js"></script>
+</body>
+</html>
